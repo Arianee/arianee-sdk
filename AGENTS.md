@@ -75,7 +75,7 @@ This is a **library monorepo** — packages are published to npm, not deployed a
 
 ### CI/CD
 - **CircleCI** — builds, lints, and tests all packages
-- Node.js 18.16.0
+- Node.js 18.20.8 in CI (`.circleci/config.yml`); 18.16.0 locally (`.nvmrc`)
 
 ## Configuration
 
